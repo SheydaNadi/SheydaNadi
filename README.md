@@ -19,7 +19,7 @@ Interested in **Artificial Intelligence, Machine Learning, and Computer Vision**
 - COMSOL Multiphysics
 
 ### 📫 Connect with Me
-- [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/sheyda-nadi-967991226/))
+- [LinkedIn]([(https://www.linkedin.com/in/sheyda-nadi-967991226/)])
 
 ---
 
