@@ -9,17 +9,14 @@ Interested in **Artificial Intelligence, Machine Learning, and Computer Vision**
 
 ### 🔬 Research Interests
 - Machine Learning & Deep Learning
-- Computer Vision
-- Microfluidics & MEMS
-- Biomedical Engineering
+- Computer Vision in Microfluidics & MEMS
 
 ### 🛠️ Tools & Technologies
 - Python | MATLAB
-- PyTorch
 - COMSOL Multiphysics
 
 ### 📫 Connect with Me
-- [LinkedIn]([(https://www.linkedin.com/in/sheyda-nadi-967991226/)])
+- [LinkedIn](https://www.linkedin.com/in/sheyda-nadi-967991226/)
 
 ---
 
